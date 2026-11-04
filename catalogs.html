@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталоги — АВЕЛЕВ</title><meta name="description" content="55 каталогов и технических документов HERZ, KAN-therm, WESER, FRESE и BERG с поиском и фильтрами."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@500;600;700;800;900&amp;family=Commissioner:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+<a href="tel:+375172417171">+375 17 241-71-71</a>
+<a href="mailto:info@avelev.by">info@avelev.by</a>
+<span class="sep">ПН–ПТ 9:00–18:00 · ТЦ «СЕНИЦА», МИНСКИЙ Р-Н</span>
+</div></div>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="АВЕЛЕВ — на главную">
+      <img src="assets/logo.webp" width="466" height="81" alt="АВЕЛЕВ">
+      <span class="tag">Современные системы<br>внутренней инженерии</span>
+    </a>
+    <nav class="main"><a href="index.html">Главная</a><div class="navitem"><button type="button" aria-expanded="false" aria-haspopup="true">Продукция <svg width="10" height="7" viewBox="0 0 10 7" fill="none" aria-hidden="true"><path d="M1 1.5L5 5.5L9 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="dropdown" hidden><a href="products.html">Все направления<small>обзор и номенклатура</small></a><a href="heating.html">Отопление<small>проект · расчёт · материалы</small></a><a href="water.html">Водоснабжение<small>ХВС и ГВС, насосы, учёт</small></a><a href="sewerage.html">Канализация<small>уклоны, диаметры, стояки</small></a><a href="ventilation.html">Вентиляция и кондиционирование<small>воздухообмен и параметры</small></a></div></div><a href="catalogs.html" class="is-current">Каталоги</a><a href="brands.html">Бренды</a><a href="projects.html">Проекты</a><a href="about.html">О компании</a><a href="contacts.html">Контакты</a></nav>
+    <a class="callbtn" href="tel:+375172417171"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 2h3l1.5 3.5L6 7a9 9 0 003 3l1.5-1.5L14 10v3a1 1 0 01-1 1A11 11 0 012 3a1 1 0 011-1z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg> +375 17 241-71-71</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mobnav" aria-label="Меню">
+      <svg width="18" height="14" viewBox="0 0 18 14" fill="none" aria-hidden="true"><path d="M0 1h18M0 7h18M0 13h18" stroke="currentColor" stroke-width="1.6"/></svg>
+    </button>
+  </div>
+  <div id="mobnav" hidden><a href="index.html">Главная</a><a href="products.html">Продукция</a><a class="sub" href="heating.html">Отопление</a><a class="sub" href="water.html">Водоснабжение</a><a class="sub" href="sewerage.html">Канализация</a><a class="sub" href="ventilation.html">Вентиляция и кондиционирование</a><a href="catalogs.html">Каталоги</a><a href="brands.html">Бренды</a><a href="projects.html">Проекты</a><a href="about.html">О компании</a><a href="contacts.html">Контакты</a><a class="tel" href="tel:+375172417171">+375 17 241-71-71</a></div>
+</header>
+<main><div class="pagehead"><div class="wrap">
+<p class="crumbs"><a href="index.html">Главная</a><span>/</span><em style="font-style:normal">Каталоги</em></p>
+<h1>Каталоги и техдокументация</h1>
+<p class="lede">55 документов по пяти брендам в одном месте — с поиском и фильтрами. Каталоги с ценами, технические описания, справочники теплоотдач, книги проектировщика, типовые схемы и памятки монтажникам.</p>
+
+</div></div>
+<section class="band-paper"><div class="wrap">
+  <div class="cat-tools">
+    <div class="search">
+      <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <input type="search" id="catSearch" placeholder="Поиск: клапан, котёл, тёплый пол, балансировка…" aria-label="Поиск по каталогам">
+    </div>
+  </div>
+  <div class="cat-tools">
+    <div class="chips" id="brandChips" role="group" aria-label="Фильтр по бренду"></div>
+    <div class="chips" id="typeChips" role="group" aria-label="Фильтр по типу документа" style="margin-left:auto"></div>
+  </div>
+  <p class="cat-count" id="catCount"></p>
+  <div class="cat-list" id="catList"></div>
+  <p class="form-note" style="margin-top:14px">Файлы открываются с avelev.by в новой вкладке. Нужного документа нет в списке — <a href="contacts.html" style="color:var(--accent)">напишите нам</a>, пришлём.</p>
+</div></section>
+
+<section class="band-white"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Бренды</p><div><h2>Чьи каталоги здесь собраны</h2></div></div>
+  <div class="brandstrip"><a href="brands.html" aria-label="HERZ Armaturen"><img src="assets/herz.webp" alt="HERZ Armaturen" loading="lazy"></a><a href="brands.html" aria-label="System KAN-therm"><img src="assets/kan.webp" alt="System KAN-therm" loading="lazy"></a><a href="brands.html" aria-label="Weser Trading"><img src="assets/weser.webp" alt="Weser Trading" loading="lazy"></a><a href="brands.html" aria-label="FRESE A/S"><img src="assets/frese.webp" alt="FRESE A/S" loading="lazy"></a><a href="brands.html" aria-label="BERG"><img src="assets/berg.webp" alt="BERG" loading="lazy"></a></div>
+</div></section>
+
+<section class="ctaband"><div class="wrap">
+<div>
+  <h2>Расскажите про объект — посчитаем</h2>
+  <p>Планировки, теплопотери, условия подключения. По телефону быстрее всего понять, что именно нужно считать и сколько это займёт.</p>
+</div>
+<div class="cta-row">
+  <a class="btn btn-primary" href="tel:+375172417171">+375 17 241-71-71</a>
+  <a class="btn btn-ghost" href="contacts.html">Оставить заявку</a>
+</div>
+</div></section></main>
+<footer class="site"><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <a href="index.html"><img class="flogo" src="assets/logo.webp" width="466" height="81" alt="АВЕЛЕВ"></a>
+      <p class="about">ООО «АВЕЛЕВ-проект» — проектирование, расчёт, комплектация и поставка систем внутренней инженерии. Опт и розница. Минский район, Беларусь.</p>
+    </div>
+    <div>
+      <h5>Продукция</h5>
+      <ul>
+        <li><a href="heating.html">Отопление</a></li>
+        <li><a href="water.html">Водоснабжение</a></li>
+        <li><a href="sewerage.html">Канализация</a></li>
+        <li><a href="ventilation.html">Вентиляция и кондиционирование</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Компания</h5>
+      <ul>
+        <li><a href="about.html">О компании</a></li>
+        <li><a href="brands.html">Бренды</a></li>
+        <li><a href="catalogs.html">Каталоги</a></li>
+        <li><a href="projects.html">Проекты</a></li>
+        <li><a href="reviews.html">Отзывы</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Контакты</h5>
+      <ul>
+        <li><a class="mono" href="tel:+375172417171">+375 17 241-71-71</a></li>
+        <li><a href="mailto:info@avelev.by">info@avelev.by</a></li>
+        <li><span style="font-size:14px;color:var(--muted)">Пн–Пт 9:00–18:00</span></li>
+        <li><a href="contacts.html">Как проехать</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 ООО «АВЕЛЕВ-проект». Все права защищены.</span>
+    <span>Отопление · Водоснабжение · Канализация · ВиК</span>
+  </div>
+</div></footer>
+<script>window.AVELEV_DOCS=[["WESER", "Каталоги", "Каталог WESER", "/weser/catalog_weser_avelev.pdf", "5,9"], ["FRESE", "Каталоги", "Каталог Frese (с ценами)", "/frese/catalog_frese.pdf", "0,5"], ["BERG", "Каталоги", "Каталог BERG (с ценами)", "/berg/catalog_berg.pdf", "2,5"], ["HERZ", "Каталоги", "Каталог Herz", "/Herz/katalog_herz.pdf", "5,1"], ["HERZ", "Каталоги", "Программа поставок Herz", "/Herz/programma_postavok_herz.pdf", "6,0"], ["KAN-therm", "Каталоги", "KAN-therm 6 в 1", "/kan/kan-therm_6_in_1.pdf", "7,4"], ["KAN-therm", "Каталоги", "Система KAN-therm Push", "/kan/systema_kan-therm_push_c.pdf", "1,3"], ["KAN-therm", "Каталоги", "Система KAN-therm Press", "/kan/sistema_kan-therm_press_c.pdf", "1,4"], ["KAN-therm", "Каталоги", "Система KAN-therm PP", "/kan/sistema_kan-therm_pp_c.pdf", "1,5"], ["KAN-therm", "Каталоги", "Система KAN-therm Steel", "/kan/sistema_kan-therm_steel_c.pdf", "1,1"], ["KAN-therm", "Каталоги", "Система KAN-therm Inox", "/kan/sistema_kan-therm_inox_c.pdf", "1,0"], ["KAN-therm", "Каталоги", "Панельное отопление", "/kan/panelnoe_otoplenie_c.pdf", "4,6"], ["KAN-therm", "Каталоги", "Распределители, шкафчики и доп. элементы", "/kan/raspredeliteli_shkavchiki_i_dop_elementi.pdf", "1,2"], ["KAN-therm", "Технические", "Система KAN-therm Push — техкаталог", "/kan/tech/sistema_kan-therm_push.pdf", "3,0"], ["KAN-therm", "Технические", "Система KAN-therm Press — техкаталог", "/kan/tech/sistema_kan-therm_press.pdf", "1,2"], ["KAN-therm", "Технические", "Система KAN-therm PP — техкаталог", "/kan/tech/sistema_kan-therm_pp.pdf", "1,2"], ["KAN-therm", "Технические", "Система KAN-therm Steel — техкаталог", "/kan/tech/sistema_kan-therm_steel.pdf", "1,2"], ["KAN-therm", "Технические", "Система KAN-therm Inox — техкаталог", "/kan/tech/sistema_kan-therm_inox.pdf", "1,1"], ["KAN-therm", "Технические", "Панельное отопление — техкаталог", "/kan/tech/panelnoe_otoplenie.pdf", "3,1"], ["HERZ", "Технические", "Автоматические балансировочные клапаны", "/Herz/tech/auto_balance_klapani.pdf", "0,6"], ["HERZ", "Технические", "Комби-клапаны полностью разгруженные", "/Herz/tech/kombi-klapani_full.pdf", "0,3"], ["HERZ", "Технические", "Компактные тепловые пункты", "/Herz/tech/compact_heat_topic.pdf", "2,1"], ["HERZ", "Технические", "Металлополимерная труба ГЕРЦ", "/Herz/tech/metallopolimernaya_truba_herz.pdf", "2,8"], ["HERZ", "Технические", "Модули для приготовления горячей воды", "/Herz/tech/modules_dlya_prigotovleniya_goryachey_water.pdf", "0,9"], ["HERZ", "Технические", "Наладочный балансировочный вентиль с измерительной диафрагмой", "/Herz/tech/balance_ventil_herz.pdf", "2,6"], ["HERZ", "Технические", "Насосные группы PUMPFIX", "/Herz/tech/nasosnie_gruppi_pumpfix.pdf", "3,0"], ["HERZ", "Технические", "Радиаторные терморегуляторы", "/Herz/tech/radiatornie_termoregulatori.pdf", "1,9"], ["HERZ", "Технические", "Регулирующие клапаны, приводы и регуляторы температуры", "/Herz/tech/reguliruyuschie_klapani.pdf", "2,1"], ["HERZ", "Технические", "Шаровые краны", "/Herz/tech/sharovie_krani.pdf", "5,3"], ["HERZ", "Технические", "Сокращённая презентация Herz", "/Herz/tech/short_presentation_herz.pdf", "7,7"], ["HERZ", "Технические", "Арматура для водоснабжения", "/Herz/tech/armatura_for_water.pdf", "1,1"], ["HERZ", "Технические", "Оборудование для систем водоснабжения", "/Herz/tech/oborudovanie_dlya_sistem_vodosnabjeniya.pdf", "8,2"], ["HERZ", "Технические", "Котлы HERZ Firematic — щепа и пеллеты", "/Herz/tech/kotli_herz_firematic.pdf", "12,5"], ["HERZ", "Технические", "Котлы Pelletstar, Firematic, Firestar", "/Herz/tech/kotli_pellestar,firematic,firestar.pdf", "1,8"], ["HERZ", "Технические", "Мини-котельные и сети", "/Herz/tech/mini_kotlelni_i_seti.pdf", "17,0"], ["HERZ", "Технические", "Теплоаккумуляторы", "/Herz/tech/teploakkumulatori.pdf", "3,9"], ["HERZ", "Технические", "Тепловые насосы HERZ", "/Herz/tech/teplovie_nasosi_herz.pdf", "1,3"], ["HERZ", "Технические", "Отопление и охлаждение поверхностью пола, стен и потолков", "/Herz/tech/otoplenie_i_ohlajdenie_pomeschenia.pdf", "4,2"], ["KAN-therm", "Справочники", "Справочник панельного отопления и охлаждения", "/kan/man/spravochnik_panelnogo_otopleniya_i_ohlajdeniya.pdf", "0,8"], ["KAN-therm", "Справочники", "Справочник подпольного отопления (таблицы теплоотдач)", "/kan/man/spravochnik_podpolnogo_otopleniya(tablici_teplootdach).pdf", "10,4"], ["KAN-therm", "Справочники", "Справочник проектировщика и производителя работ", "/kan/man/spavochnik_proektirovschika_i_proizvoditelya_rabot.pdf", "6,6"], ["KAN-therm", "Справочники", "Справочник проектировщика и производителя работ (таблицы)", "/kan/man/spavochnik_proektirovschika_i_proizvoditelya_rabot (tablici).pdf", "1,5"], ["KAN-therm", "Справочники", "Справочник по подогреву открытых поверхностей", "/kan/man/spravochnik_po_podogrevu_otkritih_poverhnostey.pdf", "0,3"], ["HERZ", "Справочники", "Книга проектировщика", "/Herz/less/kniga_proektirovschika.pdf", "18,4"], ["HERZ", "Справочники", "Системы водяного отопления", "/Herz/less/sistemi_vodyanogo_otopleniya.pdf", "14,6"], ["HERZ", "Справочники", "Сердце водяного отопления", "/Herz/less/serdce_vodyanogo_otopleniya.pdf", "10,6"], ["HERZ", "Справочники", "Проектирование систем водяного отопления", "/Herz/less/proektirovanie_sistem_vodyanogo_otopleniya.pdf", "6,7"], ["HERZ", "Справочники", "Руководство по проектированию систем отопления, вентиляции и кондиционирования воздуха", "/Herz/less/rukovodstvo_po_proektirovaniyu_sistem.pdf", "17,0"], ["HERZ", "Справочники", "Регулирующие клапаны автоматизированных систем", "/Herz/less/reguliruyuschie_klapani_auto_sistem.pdf", "8,9"], ["HERZ", "Справочники", "Гидравлика в системах отопления, охлаждения, вентиляции и водоснабжения", "/Herz/less/gidravlika_v_sistemah_otopleniya.pdf", "0,5"], ["HERZ", "Справочники", "Рекомендации по проектированию поэтажной системы отопления", "/Herz/less/recomendacii_po_proektirovaniyu_poetajnoi_sistemi_otopleniya.pdf", "5,8"], ["HERZ", "Справочники", "Рекомендации по проектированию. Поквартирная система отопления", "/Herz/less/recomendacii_po_proektirovaniyu_otopleniya.pdf", "8,0"], ["HERZ", "Справочники", "Типовые схемы подключения радиаторов", "/Herz/less/tipovie_shemi_podklucheniya_radiatorov.pdf", "4,3"], ["HERZ", "Памятки", "Памятка монтажникам (арматура)", "/Herz/less/pamyatka_montajnikam(armatura).pdf", "4,2"], ["HERZ", "Памятки", "Памятка монтажникам (терморегулирующая арматура)", "/Herz/less/pamyatka_montajnikam(termoreguliruyuschaya_armatura).pdf", "4,3"]];</script><script src="site.js"></script>
+</body>
+</html>
